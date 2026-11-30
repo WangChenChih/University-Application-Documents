@@ -16,14 +16,14 @@
 \begin{document}
 
 %%%%%%%%%%%%%%% header %%%%%%%%%%%%%%%%%%
-\fancyhead[L]{\name (\href{https://wangchenchih.github.io/wangchenchih-website/}{Homepage})
-\\
-\email
-}
+\pagestyle{plain} % Keeps page numbers in the footer on pages 2+, with no header
 
-\fancyhead[C]{Physics PhD}
+\fancyhead[L]{\email}
+\fancyhead[C]{\name (\href{https://wangchenchih.github.io/wangchenchih-website/}{Homepage})}
+\fancyhead[R]{Physics PhD}
+\renewcommand{\headrulewidth}{0.4pt} % Horizontal rule under the page-1 header
 
-\fancyhead[R]{Date of Birth: \birthdate}
+\thispagestyle{fancy} % Displays the fancy header on Page 1 only
 
 %%%%%%%%%%%%%%% title %%%%%%%%%%%%%%%
 \begin{center}
@@ -36,7 +36,7 @@
 
 
 %%%%%%%%%%%%%%% main text %%%%%%%%%%%%%%%
-\fontsize{12pt}{24pt}\selectfont
+\fontsize{12pt}{16pt}\selectfont
 
 \begin{multicols}{2}
     \input{U-of-T}
