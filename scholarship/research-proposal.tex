@@ -1,44 +1,21 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 研究名稱、摘要、目標、內容
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsubsection*{Abstract}
-A quantum spin liquid is a novel phase of matter that lies beyond the conventional Ginzburg-Landau paradigm, as there is no broken symmetry or well-defined local order parameter. Recent theoretical studies, such as the theory of quantum order, have implied that spin liquids are characterized by the entanglement pattern among correlated spins. At the same time, the low-energy effective theory near spin-liquid states under the parton mean-field approximation is usually considered as a gauge theory hosting \textit{deconfined} excitations such as spinons. In this study, we discuss the  
+A quantum spin liquid is a novel phase of matter that lies beyond the conventional Ginzburg-Landau paradigm, as there is no broken symmetry or well-defined local order parameter. Recent theoretical studies, such as the theory of quantum order, have implied that spin liquids are characterized by the entanglement pattern among correlated spins. At the same time, the low-energy effective theory near spin-liquid states under the parton mean-field approximation is usually considered as a gauge theory hosting \textit{deconfined} excitations such as spinons. In this study, we discuss entanglement properties of quantum spin liquids described by parton mean-field theories. We construct density matrices and solve the entanglement spectrum, and we expect it to be \textit{quasi}-degenerate, similar to the degeneracy observed in Kitaev spin liquids.   
 
+% On the other hand, the parton mean-field theory serves as an efficient approximation approach to solve systems that are likely to possess spin-liquid ground states. Under the mean-field approximation 
 
-
-On the other hand, the parton mean-field theory serves as an efficient approximation approach to solve systems that are likely to possess spin-liquid ground states. Under the mean-field approximation 
-
-deconfined gauge theory and excitations. 
+% deconfined gauge theory and excitations. 
 
 
 
 \subsubsection*{Goal and Methods}
-Majorana representation of Hamiltonians that host $\mathbb{Z}_2$ spin liquid ground states~\cite{PhysRevB.85.094418}
+It has long been shown that the quantum spin liquid states can be described by deconfined gauge theory, where the gauge field arises from spin correlations while deconfined excitations are called spinons~\cite{Savary_2017}. Among various models that host quantum spin liquid states, the Kitaev model is widely known for its elegant structure and the exactly solvable feature~\cite{KITAEV20062}. On the other hand, our previous work shows that the entanglement spectrum of an arbitrary reduced density matrix is extensively degenerate, arising from the effective electric fields in the effective gauge theory and the exact 1-form symmetry of the model~\cite{cvny-cwj5}. This degeneracy is considered one characteristic of deconfined gauge fields, particularly when the gauge group is $\mathbb{Z}_2$~\cite{PhysRevX.15.011001}. From these points of view, we would like to ask: \textit{Is it possible to determine whether the low-energy physics of a spin system is equivalent to a gauge theory by examining the structure of the ground-state density matrix? Also, can we know whether it is confined or deconfined?} Investigating this question may help us understand quantum matter from a quantum information point of view~\cite{zeng2019quantum} but also provide a systematic numerical framework for characterizing quantum spin liquids. 
 
-
-The Kitaev ground state is a paradigmatic example in which its physical spin density matrix can be written explicitly. From the block-diagonal structure of the entanglement spectrum, together with the comparison of the irreducible blocks with the Majorana fermion representation, we can see that the elementary excitations governing the low-energy physics of the Kitaev model are deconfined Majorana fermions. Given this result, we came up with another question: \textit{is it possible to determine whether the low-energy physics of a spin system is equivalent to a gauge theory by examining the structure of the ground-state density matrix? Also, can we know whether it is confined or deconfined?}
-
-From analyzing the Kitaev model, we obtain the picture that the deconfined elementary excitations are endpoints of segments of Wilson loop operators, where the segments are products of gauge fields along certain paths. Although the Wilson loop operators and the gauge path are explicitly defined in the Kitaev ground state, it is generally not clear how to define them in an arbitrary spin model. 
-
+It is shown that Majorana fermions form an effective representation of this type of model, where the Kitaev honeycomb model~\cite{KITAEV20062} is a typical example. In general, a parton mean-field Hamiltonian respecting spin-rotational symmetry that can host quantum spin liquids can also be represented in terms of Majorana fermions in an elegant form~\cite{PhysRevB.85.094418}. The mean-field Hamiltonian is exactly solvable, and both density matrices and reduced density matrices can be obtained using a method similar to~\cite{cvny-cwj5}. Our goal is to see whether a spin density matrix can be effectively written as a direct sum of fermionic density matrices,
 $$
-\langle\mathsf{S}_{\mathrm{min}}\rangle = \sup_{\mathsf{S}\in \mathcal{C}} \langle\mathsf{S}\rangle \sim e^{-b|\mathcal{C}|}
+\rho \sim \bigoplus_{n} \rho^{(n)}_F.
 $$
-
-For the Kitaev ground state, the operator $\mathsf{S}_{\mathrm{min}}$ is the Wilson loop.
-
-$$
-\mathsf{S}_{0}^{\mathrm{K}} = \prod_{\braket{ij}}\sigma_i^{\alpha_{ij}}\sigma_j^{\alpha_{ij}}
-$$
-
-For an unknown model, however, we don’t know the spin correlations in general. Therefore, an ansatz state would be the most feasible starting point for discussions in this direction.
-
-If the theory is completely based on spin correlation functions and their spatial scaling behaviour, then the density matrix won’t have any advantages for this problem. Therefore, we have to emphasize that the starting point of the theory is to see whether a spin density matrix can be effectively written as a direct sum of fermionic density matrices,
-
-$$
-\rho \sim \bigoplus_{n} \rho^{(n)}_F
-$$
-
-If the structure exists, then we can assert that the state can be mapped to an effective fermionic problem (or bosonic, depending on the statistics of string endpoints). If the relation holds approximately, we also have more or less confidence in saying that the low-energy excitations are deconfined fermions (bosons). Yet, we haven’t developed a systematic way to describe how closely the two states are related.
-
-Also, according to Xu’s theory, the sufficient condition for exact block-diagonalization to hold, at least for $\mathbb{Z}_2$ gauge theory, is the simultaneous presence of the 1-form Wilson symmetry and the exact Gauss law. These two conditions happen to be the precursors of the deconfined-gauge-theory representation of the low-energy physics.
-
-The first issue we need to address is how we should define a \textit{quasi}-degenerate spectrum. Equivalently, how should we define a \textit{quasi}-block-diagonalized density matrix where each irreducible block is a fermionic density matrix?
-
-\cite{cvny-cwj5}
+If the structure exists, then we can assert that the state can be mapped to an effective fermionic problem (or bosonic, depending on the statistics of string endpoints). If the relation holds approximately, we also have more or less confidence in saying that the low-energy excitations are deconfined fermions (bosons). Yet, we haven’t developed a systematic way to describe how closely the two states are related. In addition, according to Ref.~\cite{PhysRevX.15.011001}, the sufficient condition for exact block-diagonalization to hold, at least for $\mathbb{Z}_2$ gauge theory, is the simultaneous presence of the 1-form Wilson symmetry and the exact Gauss law. These two conditions are precursors of the deconfined-gauge-theory representation of the low-energy physics. Although the entanglement spectrum of an arbitrary spin liquid state is unlikely to be exactly degenerate as in Kitaev spin liquids, we can still define a concept of \textit{quasi}-degeneracy. In other words, we need to find a way to identify \textit{quasi}-block-diagonalized density matrices where each irreducible block is the density matrix of deconfined fermions.
