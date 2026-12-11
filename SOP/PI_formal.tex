@@ -1,0 +1,49 @@
+\documentclass[12font]{article}
+
+\input{formal-sop-packages}
+
+%%%%%%%%% newcommands for sec and item %%%%%%%%%
+
+\input{formal-sop-new-env-def}
+
+%%%%%%%%%%%%%%% basic info %%%%%%%%%%%%%%%%
+\newcommand{\name}{Chen-Chih Wang}
+\newcommand{\zhname}{王晨志}
+\newcommand{\email}{good.wangchanz@gapp.nthu.edu.tw}
+\newcommand{\birthdate}{July 7, 2002}
+\newcommand{\university}{Perimeter Institute}
+
+\begin{document}
+
+%%%%%%%%%%%%%%% header %%%%%%%%%%%%%%%%%%
+\pagestyle{plain} % Keeps page numbers in the footer on pages 2+, with no header
+
+\fancyhead[L]{\email}
+\fancyhead[C]{\name (\href{https://wangchenchih.github.io/wangchenchih-website/}{Homepage})}
+\fancyhead[R]{Physics PhD}
+\renewcommand{\headrulewidth}{0.4pt} % Horizontal rule under the page-1 header
+
+\thispagestyle{fancy} % Displays the fancy header on Page 1 only
+
+%%%%%%%%%%%%%%% title %%%%%%%%%%%%%%%
+\begin{center}
+\fontsize{20pt}{15pt}\selectfont
+\textbf{\underline{\textsc{Statement of Purpose}}}
+\\
+\fontsize{15pt}{20pt}\selectfont
+\textbf{\university}
+\end{center}
+
+
+%%%%%%%%%%%%%%% main text %%%%%%%%%%%%%%%
+\fontsize{12pt}{16pt}\selectfont
+
+\begin{multicols}{2}
+    \input{PI}
+\end{multicols}
+
+
+\bibliographystyle{my_apsrev4-2}
+\bibliography{ref}% Produces the bibliography via BibTeX.
+
+\end{document}
