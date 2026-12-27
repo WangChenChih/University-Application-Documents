@@ -1,0 +1,45 @@
+1. Which program are you applying to? I assume you are applying to the Ph.D. program in Physics at UC Davis. Is that correct?
+
+Ans: Yeah, of course. 
+
+2. Have you contacted Professor Isaac Kim?
+
+In particular, have you discussed the possibility of joining his group or receiving supervision from him? Since he is in Computer Science, it would be useful to know whether you have already established a connection or whether you are expressing research interest for the first time.
+
+Ans: No, I haven't contacted him or collaborated with him. I only read some of his papers on many-body entanglement and quantum order.
+
+3. Would you like to identify another UC Davis Physics faculty member as well? This may strengthen the program-alignment section, especially if Isaac Kim is not formally part of the Physics graduate program. Some possible research connections include:
+- Alex Thomson — theoretical work on spin liquids, quantum criticality, and disordered field theories.
+- Rajiv Singh — theoretical quantum magnetism.
+- Tessa Cookmeyer — condensed matter theory.
+These are possible complementary connections, not assumptions that they would necessarily be available as your advisors. Would you like me to consider one or more of them, or would you prefer to focus primarily on Isaac Kim?
+
+Ans: I'm particularly drawn to Prof. Tessa Cookmeyer's work on spin liquids and Kitaev materials. The following paper is one example
+
+@article{PhysRevLett.132.186501,
+  title = {Engineering the Kitaev Spin Liquid in a Quantum Dot System},
+  author = {Cookmeyer, Tessa and Das Sarma, Sankar},
+  journal = {Phys. Rev. Lett.},
+  volume = {132},
+  issue = {18},
+  pages = {186501},
+  numpages = {8},
+  year = {2024},
+  month = {Apr},
+  publisher = {American Physical Society},
+  doi = {10.1103/PhysRevLett.132.186501},
+  url = {https://link.aps.org/doi/10.1103/PhysRevLett.132.186501}
+}
+
+In their paper, they proposed a potential experimental setup to realize the Kitaev model using quantum dots. This sort of experimental realization-oriented research really interests me. Although my current research direction is entanglement patterns in strongly correlated systems, I still believe that detectable and measurable quantities are the most important part of scientific research. At the same time, proposing experimental approaches also allows us to elaborate the physical concepts in a more understandable and accessible way for physicists with diverse backgrounds. In particular, the concept of entanglement pattern is still not well-defined, and we are still not very clear how to experimentally measure and quantify it. Therefore, I think it is interesting and meaningful to propose an artificial experimental setup for more convenient and precise tuning that might help us understand the physics of many-body entanglement. But, of course, my main reason for being interested in this kind of work is that my research experience centers on Kitaev spin liquids. Considering my familiarity with the Kitaev model and quantum spin liquids, as well as their relationships with quantum information, I believe I can contribute insightful and inspiring ideas to the research environment.
+
+4. What specifically attracts you to Professor Kim's work? My current interpretation is that you are interested in moving beyond the study of entanglement as a property of a particular quantum state, toward using quantum-information concepts to characterize and understand many-body phases. For example, your work on density matrices and entanglement in the Kitaev model could naturally motivate questions about modular operators, topological invariants, and general criteria for topological order. Is this interpretation accurate? Or is there another aspect of his research that particularly interests you?
+
+Ans: Fairly accurate enough. Regarding the density matrix, more precisely, I think our work may serve as a platform for investigating whether the results from the entanglement bootstrap program are correct or not, how precise they are, and how we can relate quantum entanglement to the conventional gauge theory description of several strongly correlated systems. Their work on the modular commutator, which relies on reduced density matrices, and its implications for chiral central charge is one example. In their paper, they assume several axioms, such as the quantum Markov chain and the fact that low-lying states in the entanglement spectrum encode information about low-energy physics near the boundary, similar to the Li-Haldane conjecture. With these bootstrap assumptions, they derived a relationship between the chiral central charge and the modular commutator. Our work on the Yao-Kivelson model can then be a benchmark to test the theory, since we found a way to exactly represent the reduced density matrix in terms of Pauli strings in an organized form. Furthermore, similar to Kitaev spin liquids, there is a clear correspondence between the spin states and the gauge-theory perspective. If we successfully find a way to integrate these works, we might be able to further explore the unified nature encompassing both the gauge theory and entanglement patterns, and that is one of my long-term goals.
+
+5. What direction would you like to emphasize for your PhD? Based on our previous discussions, I see three possible directions:
+- Quantum information and topological phases: using entanglement, modular operators, and related information-theoretic quantities to characterize topological order.
+- Quantum spin liquids and gauge theories: understanding how gauge structures and fractionalization manifest in physical spin systems and their entanglement.
+- Quantum information in many-body systems more broadly: exploring concepts such as quantum magic, multipartite entanglement, and quantum error correction in condensed matter systems.
+
+Ans: I think the three aspects are equally important. Please keep their length as equal as possible.
