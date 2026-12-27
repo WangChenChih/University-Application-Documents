@@ -1,0 +1,77 @@
+**1. What aspect of Prof. Ryu’s work interests you most?**
+
+For example, is it primarily:
+
+- The use of multipartite entanglement to characterize topological phases beyond conventional bipartite entanglement?
+- The physical meaning of quantities such as the Markov gap and their relationship to topological order?
+- The theoretical techniques, such as conformal interfaces and the bulk-boundary correspondence?
+- The possibility of developing new multipartite-entanglement measures to investigate strongly correlated systems?
+
+You can choose more than one, or explain your interest in your own words. I am particularly interested in knowing what you found intellectually compelling when reading the paper.
+
+Ans: I'm particularly drawn to Prof. Shinsei's work on field theory and quantum information (entanglement), and the major reason is that this aligns with my current research direction and my ultimate goal. The following two are additional examples. They are about the higher berry connection discussed using MPS, a tensor network language that can reflect the entanglement pattern, and the relationships between entanglement and quantum geometry, which is usually used to discuss band topology. 
+https://arxiv.org/abs/2405.05327 (higher berry connection for MPS)
+https://arxiv.org/abs/2408.10314 (entanglement bound with metic)
+As I might have mentioned in my previous draft, I have been interested in the quantum information perspective, in particular the quantum entanglement point of view, to understand various emergent theoretical phenomena in condensed matter theory, such as the topological order and the effective gauge field theory description of states in strongly correlated systems. In particular, my work on Kitaev spin liquids, quantum magic (@misc{Wang_KitaevMagic,
+  author       = {Wang, Chen-Chih},
+  title        = {Magic in the {Kitaev} Model},
+  howpublished = {Manuscript},
+  year         = {2026},
+  url          = {https://github.com/WangChenChih/Kitaev-magic}
+}), and multipartite entanglement (@misc{Wang_LoopyGME_Kitaev,
+  author       = {Wang, Chen-Chih},
+  title        = {Loopy Genuine Multipartite Entanglement in the {Kitaev} Model},
+  howpublished = {Manuscript},
+  year         = {2026},
+  url          = {https://github.com/WangChenChih/loopy-GME-pattern-in-QSL}
+}) are also highly related to Shinsei's research. Therefore, I believe my research experience and knowledge background make me suitable for working in his research group.
+
+**2. How would you like to develop your current multipartite-entanglement research during your PhD?**
+
+Your current work on the Yao–Kivelson model suggests several possible directions. For instance, would you prefer to:
+
+- Develop a more general theoretical framework for understanding the emergence of genuine multipartite entanglement from gauge structures?
+- Investigate whether the multipartite-entanglement measures developed in other contexts, such as those studied by Prof. Ryu, can reveal new properties of Kitaev spin liquids?
+- Extend your research beyond Kitaev-type models to more general topological phases and strongly correlated systems?
+
+These directions are not mutually exclusive. I would just like to identify which one most closely represents your current ambition.
+
+Ans: I think expanding the present result to a more general situation and more relaxed conditions is the most feasible and interesting direction. So far, our discussion is only limited to the Yao-Kivelson model simply because of the convenience for theoretical analysis. However, the difficulty of discussing GME majorly arises from the definition of the quantitative measure. Regarding this question, Shinsei's research might provide an insightful resolution, as he has diverse experience with many-body entanglement. I remember that he and his collaborators have an unpublished work focusing on multipartite entanglement, but rather than use the GME negativity, which analytical calculations can barely handle, they use multientropy instead (see https://indico.yukawa.kyoto-u.ac.jp/event/57/contributions/1381/attachments/897/1194/Ryu-Slides_PermutationDefect.pdf). I'm always fascinated by defining new quantities for understanding emergent phenomena (stabilizer renyi entropy is one example), since it can not only benefit analytical calculation but sometimes also provide useful insight into possible experimental approach to detect obscure genuine quantum features and patterns that is not transparent to be seen.
+
+**3. Are there any other Princeton faculty members whose research interests you?**
+
+Prof. Ryu can certainly be the central focus. However, if there are other faculty members whose work you would be interested in learning from or collaborating with, please let me know. It is perfectly fine if your primary interest is Prof. Ryu.
+
+Ans: Currently, no. And I believe the paragraph about Prof. Shinsei might already take up a large amount of space. Remember, the number of words in the text must be less than 1000.
+
+**4. One final question: have you had any direct exposure to Prof. Ryu’s research beyond reading this paper?**
+
+For example, did you attend his talk at NTHU in April 2026, watch any of his lectures, or read other papers from his group? If so, this could give us a more personal and convincing explanation of why you are interested in working with him.
+
+Ans: No. However, I attend a lot of his talks (he visited Taiwan very often, because Prof. Po-Yao Chang, one of the professors in our department, who is also one of my recommenders, has been his research collaborator and close friend) and even have a face-to-face discussion with him. He is also one of the audience members at one of my talks in a mini-workshop at NTHU (the Nov 2026 one listed on my CV).
+
+
+## **4. How I plan to structure the statement**
+
+One important point: Princeton's Physics Department specifically recommends using the statement to discuss your research background and research interests at Princeton. It says applicants generally do not need to spend space explaining how they first developed an interest in physics.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://gradschool.princeton.edu\&sz=32)
+
+Graduate School
+
+
+
+Accordingly, I would organize your statement approximately as follows:
+
+1. **Research interests:** Introduce your central interest in the relationship between quantum information, entanglement, and emergent phenomena in strongly correlated systems.
+2. **Undergraduate research:** Explain how your tensor-network project introduced you to the connection between gauge theory and entanglement.
+3. **Master’s research:** Discuss your density-matrix framework, your individual contributions, and the significance of your published work.
+4. **Current and future research directions:** Explain your ongoing work on quantum magic and genuine multipartite entanglement, and how you hope to develop these ideas further.
+5. **Why Princeton:** Explain the specific intellectual connection between your interests and Prof. Ryu’s research.
+6. **Long-term goals:** Briefly describe your ambition to become an independent researcher and university professor.
+
+I will aim for approximately **800–900 words**, leaving some room below the 1,000-word limit.
+
+Most importantly, I want the statement to convey a genuine research trajectory: not merely that you have worked on entanglement and want to continue studying it, but that your previous research has led you to increasingly fundamental questions about how quantum correlations encode the structure and physics of many-body states.
+
+Please answer the four questions above in your own words. You don't need to write polished English; I can take care of that when preparing the draft.
